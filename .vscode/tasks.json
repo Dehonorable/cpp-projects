@@ -1,0 +1,44 @@
+{
+    "version": "2.0.0",{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build All C++ Files (MSYS2)",
+            "type": "shell",
+            "command": "C:/msys64/ucrt64/bin/g++.exe",
+            "args": [
+                "-std=c++17",
+                "-g",
+                "*.cpp",
+                "-o",
+                "program.exe"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": ["$gcc"]
+        }
+    ]
+}
+
+    "tasks": [
+        {
+            "label": "Build C++ with MSYS2",
+            "type": "shell",
+            "command": "C:/msys64/ucrt64/bin/g++.exe",
+            "args": [
+                "-std=c++17",
+                "-g",
+                "test.cpp",
+                "-o",
+                "test.exe"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": ["$gcc"]
+        }
+    ]
+}
